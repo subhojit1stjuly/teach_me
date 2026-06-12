@@ -1,0 +1,34 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        ".teach/scripts/bash/": true,
+        ".teach/scripts/powershell/": true
+    },
+    "chat.promptFilesRecommendations": {
+        "teachme.philosophy": true,
+        "teachme.define": true,
+        "teachme.assess": true,
+        "teachme.roadmap": true,
+        "teachme.validate": true,
+        "teachme.modules": true,
+        "teachme.learn": true
+    },
+    "github.copilot.chat.codeGeneration.instructions": [
+        {
+            "text": "When helping with learning or skill development, consider using the Teach Me system (teachme.*) for personalized learning paths"
+        }
+    ],
+    "files.associations": {
+        "*.agent.md": "markdown",
+        ".teach/**/*.md": "markdown",
+        "skills/**/skill-definition.md": "markdown",
+        "skills/**/roadmap.md": "markdown",
+        "skills/**/modules.md": "markdown"
+    },
+    "files.exclude": {
+        "**/.teach/memory/active-skill.json": false,
+        "**/.teach/integrations/*.json": true
+    },
+    "search.exclude": {
+        "**/skills/**/exercises/**/solutions/**": true
+    }
+}
