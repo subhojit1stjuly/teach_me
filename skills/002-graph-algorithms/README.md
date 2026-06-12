@@ -31,3 +31,38 @@ This skill follows the Teach Me learning workflow:
 ## Next Steps
 
 Run /teachme.assess to evaluate your current knowledge level and customize the learning path.
+
+
+## 🔗 Practice Repository Integration
+
+**CS_AI_Study Location**: `D:\Projects\CS_AI_Study\algorithms`
+
+### Workflow
+1. **Morning (1h)**: Study concepts in teach_me
+   - Location: `D:\Projects\ShowCase\agentAi\teach_me\skills\002-graph-algorithms\roadmap.md`
+   - Activity: Read theory, watch videos, take notes
+
+2. **Evening (2h)**: Practice problems in CS_AI_Study
+   - Location: `D:\Projects\CS_AI_Study\algorithms`
+   - Activity: Solve LeetCode, write solutions, document learnings
+
+3. **Weekend (8h/day)**: Deep dive
+   - Complete teach_me modules
+   - Solve harder problems in CS_AI_Study
+   - Update progress tracking
+
+### Example Session
+```powershell
+# Morning - Study in teach_me
+cd D:\Projects\ShowCase\agentAi\teach_me
+# Review: skills/002-graph-algorithms/modules.md
+
+# Evening - Practice in CS_AI_Study
+cd D:\Projects\CS_AI_Study\algorithms
+# Solve: 2-3 LeetCode problems
+# Document: Notes and solutions
+
+# Update progress
+cd D:\Projects\ShowCase\agentAi\teach_me
+# Edit: skills/002-graph-algorithms/progress.json
+```
